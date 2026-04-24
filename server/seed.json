@@ -1,0 +1,148 @@
+{
+  "center": {
+    "lat": 40.7549,
+    "lng": -73.984
+  },
+  "places": [
+    {
+      "id": "bella-bistro",
+      "name": "Bella Bistro",
+      "lat": 40.7498,
+      "lng": -73.9879,
+      "category": "Restaurant",
+      "distance": "0.4 mi",
+      "accessibility": {
+        "entrance_step_free": true,
+        "elevator_available": true,
+        "restroom_accessible": true,
+        "notes": "Ramp at side entrance on 5th Ave."
+      },
+      "hints": [
+        {
+          "type": "entrance",
+          "lat": 40.74995,
+          "lng": -73.9875,
+          "text": "Use side ramp by alley"
+        }
+      ],
+      "verification_count": 3
+    },
+    {
+      "id": "green-salad",
+      "name": "Green Salad Café",
+      "lat": 40.7583,
+      "lng": -73.9818,
+      "category": "Restaurant",
+      "distance": "0.6 mi",
+      "accessibility": {
+        "entrance_step_free": true,
+        "elevator_available": false,
+        "restroom_accessible": true,
+        "notes": "Main floor dining. Restroom rear hallway."
+      },
+      "hints": [
+        {
+          "type": "entrance",
+          "lat": 40.75825,
+          "lng": -73.982,
+          "text": "Level entrance at main door"
+        }
+      ],
+      "verification_count": 1
+    },
+    {
+      "id": "skyline-hotel",
+      "name": "Skyline Hotel",
+      "lat": 40.7622,
+      "lng": -73.9856,
+      "category": "Hotel",
+      "distance": "0.9 mi",
+      "accessibility": {
+        "entrance_step_free": true,
+        "elevator_available": true,
+        "restroom_accessible": true,
+        "notes": "Automatic doors. Elevators 42\" wide."
+      },
+      "hints": [
+        {
+          "type": "entrance",
+          "lat": 40.76235,
+          "lng": -73.98555,
+          "text": "Automatic doors at main entrance"
+        }
+      ],
+      "verification_count": 5
+    },
+    {
+      "id": "plaza-museum",
+      "name": "Plaza Museum",
+      "lat": 40.7643,
+      "lng": -73.973,
+      "category": "Museum",
+      "distance": "1.1 mi",
+      "accessibility": {
+        "entrance_step_free": false,
+        "elevator_available": true,
+        "restroom_accessible": false,
+        "notes": "Elevator to galleries. Portable ramp requested at desk."
+      },
+      "hints": [
+        {
+          "type": "entrance",
+          "lat": 40.76425,
+          "lng": -73.9732,
+          "text": "Ask at desk for portable ramp"
+        }
+      ],
+      "verification_count": 0
+    },
+    {
+      "id": "the-mount-sinai-hospital",
+      "name": "The Mount Sinai Hospital",
+      "lat": 40.789975,
+      "lng": -73.953234,
+      "category": "Hospital",
+      "distance": "",
+      "accessibility": {
+        "entrance_step_free": true,
+        "elevator_available": true,
+        "restroom_accessible": true,
+        "notes": ""
+      },
+      "hints": [],
+      "verification_count": 0
+    },
+    {
+      "id": "new-york-penn-station",
+      "name": "New York Penn Station",
+      "lat": 40.750241,
+      "lng": -73.992813,
+      "category": "Transit Station",
+      "distance": "",
+      "accessibility": {
+        "entrance_step_free": true,
+        "elevator_available": true,
+        "restroom_accessible": true,
+        "notes": ""
+      },
+      "hints": [],
+      "verification_count": 0
+    },
+    {
+      "id": "grand-central-terminal",
+      "name": "Grand Central Terminal",
+      "lat": 40.75283,
+      "lng": -73.977191,
+      "category": "Transit Station",
+      "distance": "",
+      "accessibility": {
+        "entrance_step_free": true,
+        "elevator_available": true,
+        "restroom_accessible": true,
+        "notes": ""
+      },
+      "hints": [],
+      "verification_count": 0
+    }
+  ]
+}
